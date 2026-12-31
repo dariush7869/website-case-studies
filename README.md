@@ -2,13 +2,14 @@
 
 **Dariush Manouchehri · Web design, digital branding and industrial business**
 
-Three live website experiences, documented through their public interfaces. Each study examines the business context, information architecture, visual direction and user journey.
+Three live website experiences documented through their public interfaces, plus an original portfolio concept with inspectable code and a documented React/TypeScript migration.
 
-| Website | Design focus | Key journey |
+| Project | Design focus | Key journey |
 | --- | --- | --- |
 | [Pooya Felez Omid](#pooya-felez-omid--pfo) | Multilingual industrial B2B | Product discovery → technical inquiry |
 | [Pooya Sanat Maham](#pooya-sanat-maham--psm) | Manufacturing and product commerce | Product selection → order or quotation |
 | [DUORA](#duora--digital-studio) | Digital identity and interactive storytelling | Discover work → understand services → contact |
+| [Material Index](./material-index-case-study.md) | Industrial catalog · React/TypeScript | Search → inspect → shortlist |
 
 ---
 
@@ -68,8 +69,18 @@ Three live website experiences, documented through their public interfaces. Each
 
 ---
 
+## Material Index — portfolio concept
+
+[Read the full design and engineering case study](./material-index-case-study.md) · [Live demo](https://dariush7869.github.io/material-index/)
+
+![Live Material Index catalog showing search, categories and product cards](./material-index-catalog.jpg)
+
+An original catalog concept demonstrating a framework-free to React to strict TypeScript migration with the existing visual design and behavior preserved. The separate case study links to source, migration Pull Requests, seven regression tests and recorded responsive and accessibility checks.
+
+---
+
 ## Scope and credits
 
-These notes document public-facing design and observable features, not individual authorship, source-code implementation, private client information or measured commercial outcomes. Original website content, imagery and studio credits remain with their respective owners; the PFO and PSM sites credit DUORA. Screenshots are public website views captured on 29 December 2026. Live interfaces may change.
+The three live website studies document public-facing design and observable features, not individual authorship, source-code implementation, private client information or measured commercial outcomes. Original website content, imagery and studio credits remain with their respective owners; the PFO and PSM sites credit DUORA. Screenshots are public website views captured on 29 December 2026. Live interfaces may change.
 
-For an original, inspectable HTML/CSS/JavaScript concept, see [Material Index](https://github.com/dariush7869/material-index) and its [live demo](https://dariush7869.github.io/material-index/).
+Material Index is a public, inspectable portfolio concept using illustrative data, with React and TypeScript migrations prepared with AI assistance. Its screenshot was captured on 31 December 2026.
