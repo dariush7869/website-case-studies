@@ -2,7 +2,7 @@
 
 **Dariush Manouchehri · Web design, digital branding and industrial business**
 
-Three live website experiences documented through their public interfaces, plus an original portfolio concept with inspectable code and a documented React/TypeScript migration.
+Three live website experiences documented through their public interfaces, plus two original portfolio concepts with inspectable code, design decisions and recorded engineering checks.
 
 | Project | Design focus | Key journey |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Three live website experiences documented through their public interfaces, plus 
 | [Pooya Sanat Maham](#pooya-sanat-maham--psm) | Manufacturing and product commerce | Product selection → order or quotation |
 | [DUORA](#duora--digital-studio) | Digital identity and interactive storytelling | Discover work → understand services → contact |
 | [Material Index](./material-index-case-study.md) | Industrial catalog · React/TypeScript | Search → inspect → shortlist |
+| [VELORA](./velora-case-study.md) | Editorial furniture commerce · interactive room planner | Discover → plan → assemble a selection |
 
 ---
 
@@ -79,8 +80,18 @@ An original catalog concept demonstrating a framework-free to React to strict Ty
 
 ---
 
+## VELORA — furniture store concept
+
+[Read the full design and engineering case study](./velora-case-study.md) · [Live demo](https://dariush7869.github.io/velora-store/) · [Room Studio](https://dariush7869.github.io/velora-store/#studio)
+
+![VELORA's editorial landing page with warm interior imagery and serif typography](./velora-home.jpg)
+
+A fictional furniture storefront connecting curated product discovery to an interactive, scale-aware room planner and simulated checkout. The case study documents the visual direction, key interaction decisions and real-browser regression results at three screen sizes.
+
+---
+
 ## Scope and credits
 
 The three live website studies document public-facing design and observable features, not individual authorship, source-code implementation, private client information or measured commercial outcomes. Original website content, imagery and studio credits remain with their respective owners; the PFO and PSM sites credit DUORA. Screenshots are public website views captured on 29 December 2026. Live interfaces may change.
 
-Material Index is a public, inspectable portfolio concept using illustrative data, with React and TypeScript migrations prepared with AI assistance. Its screenshot was captured on 31 December 2026.
+Material Index and VELORA are public, inspectable portfolio concepts using illustrative data. The Material Index migrations and VELORA design and implementation were prepared with AI assistance; VELORA imagery was generated for the concept. Their screenshots were captured on 31 December 2026.
